@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "[명인명촌] 홍진이 마시는 녹풍콩180ml",
+    "description": "속이 편안하고 건강한 전통 녹풍콩 음료",
+    "price": 2500,
+    "original_price": 2500,
+    "discount": "0%",
+    "main_img": "img/tohome/md_1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "[더블루팜] 블랑 멘보샤 240g (냉동)",
+    "description": "겉은 바삭하고 속은 새우로 꽉 찬 멘보샤",
+    "price": 12000,
+    "original_price": 12000,
+    "discount": "0%",
+    "main_img": "img/tohome/md_2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "[경복궁BLACK] 영양삼계탕 1000g (냉동)",
+    "description": "깊고 진한 육수의 프리미엄 보양식",
+    "price": 13000,
+    "original_price": 13000,
+    "discount": "0%",
+    "main_img": "img/tohome/md_3.jpg"
+  }
+]

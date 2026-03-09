@@ -1,0 +1,16 @@
+[
+  {
+    "id": 4,
+    "title": "러시아 대통령궁이 택한, 단 하나의 캐비어",
+    "subtitle": "프리미엄 캐비어를 투홈에서 만나보세요",
+    "bg_color": "#faf5f0",
+    "main_img": "img/tohome/banner_caviar.jpg"
+  },
+  {
+    "id": 5,
+    "title": "건강한 아침 습관 유기농 귀리 음료 비요르",
+    "subtitle": "비요르와 함께 시작하는 가벼운 하루",
+    "bg_color": "#f1f3f4",
+    "main_img": "img/tohome/banner_bjorg.jpg"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "[약방집손녀딸] 한잔용 보리차 곡차 1호 (1.7g x 10개)",
+    "description": "군산 보리를 그대로 담은 약방집손녀딸 보리차",
+    "price": 11900,
+    "original_price": 11900,
+    "discount": "0%",
+    "main_img": "img/tohome/barley_1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "[약방집손녀딸] 흑보리+결명자 곡차 3호 (8g x 14개, 텀블러용)",
+    "description": "구수함이 살아있는 흑보리와 결명자의 조화",
+    "price": 16900,
+    "original_price": 16900,
+    "discount": "0%",
+    "main_img": "img/tohome/barley_2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "[약방집손녀딸] 아기 보리차 곡차 2호 300g",
+    "description": "우리 아이를 위한 부드럽고 순한 보리차",
+    "price": 7900,
+    "original_price": 7900,
+    "discount": "0%",
+    "main_img": "img/tohome/barley_3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "[약방집손녀딸] 브루브루 베리 보리차 50g (2.5g x 20티백)",
+    "description": "보리의 구수함에 베리의 상큼함을 더한 맛",
+    "price": 13900,
+    "original_price": 13900,
+    "discount": "0%",
+    "main_img": "img/tohome/barley_4.jpg"
+  }
+]
